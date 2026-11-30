@@ -1,0 +1,12 @@
+{"title":"Test","theme":{"env":"outdoor","sky_top":"#7fb8ec","sky_bottom":"#dff0fa","floor":"#e8d6ad","floor2":"#ddc99c"},
+"cast":[{"name":"Ava","hair_style":"short","hair_color":"#111111","shirt_color":"#3fbf8f","accessory":"none","start":{"x":-0.2,"z":0.7}},
+{"name":"Ben","hair_style":"spiky","hair_color":"#e07b25","shirt_color":"#f2c230","accessory":"glasses","start":{"x":0.25,"z":0.45}},
+{"name":"Cy","hair_style":"bob","hair_color":"#1a1a1a","shirt_color":"#8a56c9","accessory":"none","start":{"x":0.75,"z":0.45}},
+{"name":"Dee","hair_style":"bald","hair_color":"#000000","shirt_color":"#3d6fd1","accessory":"hat","start":{"x":0.55,"z":0.4}}],
+"scenery":[{"id":"ped","type":"pedestal","color":"#9aa3ad","x":0.5,"z":0.62,"scale":1.1},
+{"id":"h1","type":"house","color":"#f0a78a","x":0.15,"z":0.22,"scale":1.0},{"id":"h2","type":"house","color":"#5fc4c4","x":0.85,"z":0.22},
+{"id":"t1","type":"tree","x":0.05,"z":0.5},{"id":"b1","type":"bench","x":0.9,"z":0.55}],
+"clips":[{"narration":"test","beats":[
+{"dur":3,"cam":{"zoom":[1.0,1.15],"focus":[0.5,0.6]},"actors":[{"name":"Ava","to_x":0.3,"to_z":0.7,"expr":"smirk","pose":"idle"},{"name":"Ben","expr":"worried","pose":"hand_up"}]},
+{"dur":3,"cam":{"zoom":[1.4,1.4],"focus":"Ava"},"actors":[{"name":"Ava","pose":"press","expr":"happy"},{"name":"Cy","pose":"arms_up","expr":"scared"}],"props":[{"id":"ped","state":"pressed"}]},
+{"dur":4,"cam":{"zoom":[1.0,1.0],"focus":[0.5,0.62]},"actors":[{"name":"Ben","vanish":"dust","expr":"shock"},{"name":"Dee","pose":"shrug","expr":"sad"}],"props":[{"id":"h1","visible":false},{"id":"t1","visible":false}]}]}]}
